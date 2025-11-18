@@ -20,7 +20,7 @@ export const Dashboard: React.FC<DashboardProps> = ({ data }) => {
 
   // Default Filters
   const currentYear = new Date().getFullYear();
-  const [startYear, setStartYear] = useState<number>(1957);
+  const [startYear, setStartYear] = useState<number>((new Date().getFullYear() - 5));
   const [endYear, setEndYear] = useState<number>(currentYear);
 
   // Derived Options
