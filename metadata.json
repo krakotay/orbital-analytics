@@ -1,0 +1,5 @@
+{
+  "name": "Orbital Analytics",
+  "description": "Interactive visualization of global rocket launch data using the GCAT dataset.",
+  "requestFramePermissions": []
+}
